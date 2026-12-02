@@ -1,3 +1,5 @@
+[![CI](https://github.com/JamesMarcusAnderson/avionics-test-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/JamesMarcusAnderson/avionics-test-bench/actions/workflows/ci.yml)
+
 # avionics-test-bench
 RP2040 hardware self-test harness. Exercises GPIO, I2C, SPI, ADC, UART.
 Host script writes a JSON report and exits nonzero if the bench did not pass.
