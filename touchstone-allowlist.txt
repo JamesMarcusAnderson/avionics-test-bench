@@ -1,0 +1,4 @@
+# Touchstone allowlist: interface names the code must speak, with reasons.
+# One entry per line: the name, then the reason it must stay. Entries
+# without a reason are ignored.
+cmake CMakeLists.txt is the literal file name the CMake build system requires for the pico-sdk firmware build; it cannot be renamed.
